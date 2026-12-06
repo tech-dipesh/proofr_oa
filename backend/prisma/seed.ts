@@ -25,6 +25,7 @@ const startup = z.object({
   founders: z.array(founder),
 })
 const rows = z.array(startup).parse(JSON.parse(await readFile(new URL("./startups.json", import.meta.url), "utf8")))
+const dead: string[] = []
 for (const { founders, ...s } of rows) {
   const saved = await db.startup.upsert({ where: { name: s.name }, create: s, update: s })
   for (const f of founders) {
@@ -32,6 +33,7 @@ for (const { founders, ...s } of rows) {
     const email = f.email ?? `${first.replace(/[^a-z]/g, "")}@${s.domain}`
     const kind: "published" | "guessed" = f.email ? "published" : "guessed"
     const mx = await checkmx(email.split("@")[1] ?? s.domain)
+    if (!mx && !dead.includes(s.domain)) dead.push(s.domain)
     const vec = await embed(`${f.name}, ${f.role} at ${s.name}. ${s.about}. ${f.bio}`)
     const { email: _, ...rest } = f
     const data = { ...rest, college: f.college ?? null, email, kind, mx, vec }
@@ -39,4 +41,5 @@ for (const { founders, ...s } of rows) {
   }
 }
 console.log(`seeded ${rows.length} startups`)
+if (dead.length) console.log("domains with no mail records, check these:", dead.join(", "))
 await db.$disconnect()
