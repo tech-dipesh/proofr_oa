@@ -1,1 +1,6 @@
-commit.md
+node_modules
+.env
+dist
+*.md
+!README.md
+*.zip
