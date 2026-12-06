@@ -1,0 +1,79 @@
+generator client {
+  provider        = "prisma-client"
+  output          = "./generated/prisma"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+datasource db {
+  provider   = "postgresql"
+  extensions = [pgcrypto]
+}
+
+enum EmailKind {
+  published
+  guessed
+}
+
+model Session {
+  id      String   @id @default(uuid())
+  made    DateTime @default(now())
+  profile Profile?
+}
+
+model Profile {
+  id        String    @id @default(uuid())
+  sid       String    @unique
+  session   Session   @relation(fields: [sid], references: [id], onDelete: Cascade)
+  name      String    @default("")
+  email     String    @default("")
+  college   String    @default("")
+  school    String    @default("")
+  city      String    @default("")
+  skills    String[]
+  companies String[]
+  interests String[]
+  github    String    @default("")
+  site      String    @default("")
+  vec       Float[]
+  projects  Project[]
+}
+
+model Project {
+  id        String  @id @default(uuid())
+  profileId String
+  profile   Profile @relation(fields: [profileId], references: [id], onDelete: Cascade)
+  name      String
+  about     String  @default("")
+  skills    String[]
+}
+
+model Startup {
+  id       String    @id @default(uuid())
+  name     String    @unique
+  domain   String
+  about    String
+  city     String
+  batch    String
+  tags     String[]
+  hiring   Boolean
+  source   String
+  founders Founder[]
+}
+
+model Founder {
+  id        String    @id @default(uuid())
+  startupId String
+  startup   Startup   @relation(fields: [startupId], references: [id], onDelete: Cascade)
+  name      String
+  role      String
+  college   String?
+  companies String[]
+  bio       String
+  source    String
+  email     String
+  kind      EmailKind
+  mx        Boolean
+  vec       Float[]
+
+  @@unique([startupId, name])
+}
