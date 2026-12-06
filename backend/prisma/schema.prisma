@@ -14,10 +14,19 @@ enum EmailKind {
   guessed
 }
 
+enum Status {
+  drafted
+  sent
+  replied
+  meeting
+  noresponse
+}
+
 model Session {
-  id      String   @id @default(uuid())
-  made    DateTime @default(now())
-  profile Profile?
+  id       String     @id @default(uuid())
+  made     DateTime   @default(now())
+  profile  Profile?
+  outreach Outreach[]
 }
 
 model Profile {
@@ -27,6 +36,7 @@ model Profile {
   name      String    @default("")
   email     String    @default("")
   college   String    @default("")
+  degree    String    @default("")
   school    String    @default("")
   city      String    @default("")
   skills    String[]
@@ -74,6 +84,25 @@ model Founder {
   kind      EmailKind
   mx        Boolean
   vec       Float[]
+  outreach  Outreach[]
 
   @@unique([startupId, name])
+}
+
+model Outreach {
+  id        String   @id @default(uuid())
+  sid       String
+  session   Session  @relation(fields: [sid], references: [id], onDelete: Cascade)
+  founderId String
+  founder   Founder  @relation(fields: [founderId], references: [id], onDelete: Cascade)
+  subject   String
+  body      String
+  facts     String[]
+  status    Status   @default(drafted)
+  sends     Int      @default(0)
+  followup  String   @default("")
+  note      String   @default("")
+  updated   DateTime @updatedAt
+
+  @@unique([sid, founderId])
 }

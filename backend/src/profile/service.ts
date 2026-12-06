@@ -3,7 +3,7 @@ import { embed } from "@/infra/embed"
 import type { ProfileInput } from "@/profile/schema"
 function totext(p: ProfileInput) {
   const parts = [
-    p.college ? `student at ${p.college}` : "",
+    p.college ? `${p.degree ? `${p.degree} ` : ""}student at ${p.college}` : "",
     p.skills.length ? `skills ${p.skills.join(", ")}` : "",
     p.companies.length ? `worked at ${p.companies.join(", ")}` : "",
     ...p.projects.map((x) => `${x.name} ${x.about}`),
@@ -26,6 +26,6 @@ export async function save(sid: string, data: ProfileInput) {
   })
 }
 export async function current(sid: string): Promise<ProfileInput> {
-  const { name, email, college, school, city, skills, companies, interests, github, site, projects } = await load(sid)
-  return { name, email, college, school, city, skills, companies, interests, github, site, projects: projects.map((p) => ({ name: p.name, about: p.about, skills: p.skills })) }
+  const { name, email, college, degree, school, city, skills, companies, interests, github, site, projects } = await load(sid)
+  return { name, email, college, degree, school, city, skills, companies, interests, github, site, projects: projects.map((p) => ({ name: p.name, about: p.about, skills: p.skills })) }
 }

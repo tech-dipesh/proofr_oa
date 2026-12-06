@@ -23,3 +23,12 @@ export function tagsOf(words: string[]) {
   const found = low.map((w) => vocab[w] ?? (tags.some((t) => t === w) ? w : ""))
   return [...new Set(found)].filter(Boolean)
 }
+const names: Record<string, string | undefined> = {
+  fastapi: "FastAPI", postgres: "Postgres", postgresql: "PostgreSQL", mongodb: "MongoDB", mysql: "MySQL", sql: "SQL", aws: "AWS", gcp: "GCP", nlp: "NLP", llm: "LLM", graphql: "GraphQL",
+  "ci/cd": "CI/CD", "next.js": "Next.js", nextjs: "Next.js", node: "Node.js", "express.js": "Express", expressjs: "Express", "react native": "React Native", pytorch: "PyTorch",
+  tensorflow: "TensorFlow", langchain: "LangChain", ios: "iOS", upi: "UPI", golang: "Go", "scikit-learn": "scikit-learn", cli: "CLI", sdk: "SDK",
+}
+export function nice(skill: string) {
+  const low = skill.toLowerCase()
+  return names[low] ?? (skill === low ? low.charAt(0).toUpperCase() + low.slice(1) : skill)
+}

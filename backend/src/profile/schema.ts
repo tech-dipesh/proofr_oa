@@ -11,6 +11,7 @@ export const profile = z.object({
   name: req("name").max(80, "Please enter at most 80 characters for the name"),
   email: z.email("Please enter a valid email, for example you@gmail.com").or(z.literal("")),
   college: req("college").max(120, "Please enter at most 120 characters for the college"),
+  degree: req("degree").max(40, "Please enter at most 40 characters for the degree"),
   school: req("short school name").max(30, "Please enter at most 30 characters for the short school name"),
   city: req("city").max(60, "Please enter at most 60 characters for the city"),
   skills: list("skill"),

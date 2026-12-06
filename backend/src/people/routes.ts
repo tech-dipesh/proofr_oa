@@ -4,17 +4,11 @@ import { db } from "@/infra/db"
 import { withCatch } from "@/infra/errors"
 import { validate } from "@/infra/validate"
 import { rank } from "@/people/rank"
-import { tagsOf } from "@/profile/tags"
+import { seeker } from "@/profile/seeker"
 const router = Router()
 const one = z.object({ id: z.uuid("Please enter a valid id") })
-async function me(sid: string) {
-  const mine = await db.profile.findUnique({ where: { sid }, include: { projects: true } })
-  if (!mine?.vec.length) return null
-  const words = [...mine.skills, ...mine.interests, ...mine.projects.flatMap((p) => p.skills)]
-  return { college: mine.college, city: mine.city, companies: mine.companies, tags: tagsOf(words), vec: mine.vec }
-}
 router.get("/", withCatch(async (req, res) => {
-  const mine = await me(req.sid)
+  const mine = await seeker(req.sid)
   if (!mine) { res.status(409).json({ error: "please add your profile first" }); return }
   const founders = await db.founder.findMany({ include: { startup: true } })
   const ranked = founders.map((f) => ({ f, ...rank(mine, f) }))
@@ -26,7 +20,7 @@ router.get("/", withCatch(async (req, res) => {
   })))
 }))
 router.get("/:id", validate(one, "params"), withCatch(async (req, res) => {
-  const mine = await me(req.sid)
+  const mine = await seeker(req.sid)
   if (!mine) { res.status(409).json({ error: "please add your profile first" }); return }
   const found = await db.founder.findUnique({ where: { id: String(req.params.id) }, include: { startup: true } })
   if (!found) { res.status(404).json({ error: "person not found" }); return }

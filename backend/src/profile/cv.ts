@@ -66,8 +66,9 @@ export function parsecv(text: string) {
   const line = (sec.education ?? []).find((l) => /university|institute|college|\biit|\bnit\b|iiit|bits/i.test(l))
   const part = line?.split(/\s+[|–—]\s+|,\s+/).find((p) => /university|institute|college|\biit|\bnit\b|iiit|bits/i.test(p)) ?? ""
   const college = part.replace(/\(?\b(19|20)\d{2}\b.*$/, "").trim()
+  const degree = (sec.education ?? []).join(" ").match(/\b(BCA|MCA|BBA|MBA|B\.?Tech|M\.?Tech|B\.?E|B\.?Sc|M\.?Sc|B\.?Com|Bachelor of [A-Za-z ]+|Master of [A-Za-z ]+)\b/i)?.[1]?.trim() ?? ""
   const found: Partial<ProfileInput> = {
-    name, email, college, school: college ? title(college) || college : "", city: city ? city.charAt(0).toUpperCase() + city.slice(1) : "",
+    name, email, college, degree, school: college ? title(college) || college : "", city: city ? city.charAt(0).toUpperCase() + city.slice(1) : "",
     github: handle ? `https://github.com/${handle}` : "", site: siteof(topText), skills: skillsIn(text),
     companies: companies(sec.experience ?? []), projects: projects(sec.projects ?? []),
   }

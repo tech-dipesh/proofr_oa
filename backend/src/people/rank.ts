@@ -11,9 +11,10 @@ const skill = (me: Me, them: Them): Signal => {
   return { key: "skill", frac: Math.min(shared.length / Math.min(theirs.length, 3), 1), why: shared.length ? `your ${shared.join(" and ")} skills fit what ${them.startup.name} builds` : undefined }
 }
 const college = (me: Me, them: Them): Signal => {
-  if (!me.college || !them.college) return { key: "college", frac: null }
-  const match = same(me.college, them.college)
-  return { key: "college", frac: match ? 1 : 0, why: match ? `you both studied at ${them.college}` : undefined }
+  const theirs = (them.college ?? "").split(";").map((c) => c.trim())
+  if (!me.college || !theirs[0]) return { key: "college", frac: null }
+  const hit = theirs.find((c) => same(me.college, c))
+  return { key: "college", frac: hit ? 1 : 0, why: hit ? `you both studied at ${hit}` : undefined }
 }
 const company = (me: Me, them: Them): Signal => {
   if (!me.companies.length || !them.companies.length) return { key: "company", frac: null }
@@ -26,7 +27,7 @@ const similar = (me: Me, them: Them): Signal => {
   const frac = Math.min(Math.max((dot - 0.1) / 0.5, 0), 1)
   return { key: "vec", frac, why: frac >= 0.5 ? `your profile reads close to what ${them.startup.name} does` : undefined }
 }
-const hiring = (them: Them): Signal => ({ key: "hiring", frac: them.startup.hiring ? 1 : 0, why: them.startup.hiring ? `${them.startup.name} has open engineering roles` : undefined })
+const hiring = (them: Them): Signal => ({ key: "hiring", frac: them.startup.hiring ? 1 : 0, why: them.startup.hiring ? `${them.startup.name} has a careers page` : undefined })
 const city = (me: Me, them: Them): Signal => {
   if (!me.city || !them.startup.city) return { key: "city", frac: null }
   const match = same(me.city, them.startup.city)
