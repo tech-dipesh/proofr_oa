@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@theme {
+  --color-canvas: #eef0f4;
+  --color-ink: #464d5c;
+  --color-mute: #5f6b7f;
+  --color-primary: #2563eb;
+  --font-head: "Urbanist Variable", sans-serif;
+  --font-body: "Plus Jakarta Sans Variable", sans-serif;
+  --font-mono: "JetBrains Mono Variable", monospace;
+}
+@layer base {
+  button:not(:disabled), [role="button"]:not(:disabled), select, option, input[type="radio"], input[type="checkbox"] { cursor: pointer; }
+  body { background: var(--color-canvas); color: var(--color-ink); font-family: var(--font-body); line-height: 1.6; }
+}
