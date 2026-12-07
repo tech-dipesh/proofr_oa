@@ -11,9 +11,8 @@
     "skipLibCheck": true,
     "verbatimModuleSyntax": true,
     "esModuleInterop": true,
-    "paths": { 
-      "@/*": ["./src/*", "./prisma/*"] }
+    "paths": { "@/*": ["./src/*", "./prisma/*"] }
   },
-  "include": ["src", "../backend/prisma copy", "prisma.config.ts"],
-  "exclude": ["../backend/prisma copy/generated"]
+  "include": ["src", "prisma", "prisma.config.ts"],
+  "exclude": ["prisma/generated"]
 }

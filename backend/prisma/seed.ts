@@ -31,7 +31,7 @@ for (const { founders, ...s } of rows) {
   for (const f of founders) {
     const [first = ""] = f.name.toLowerCase().split(" ")
     const email = f.email ?? `${first.replace(/[^a-z]/g, "")}@${s.domain}`
-    const kind: "published" | "guessed" = f.email ? "published" : "guessed"
+    const kind: "verified" | "guessed" = f.email ? "verified" : "guessed"
     const mx = await checkmx(email.split("@")[1] ?? s.domain)
     if (!mx && !dead.includes(s.domain)) dead.push(s.domain)
     const vec = await embed(`${f.name}, ${f.role} at ${s.name}. ${s.about}. ${f.bio}`)

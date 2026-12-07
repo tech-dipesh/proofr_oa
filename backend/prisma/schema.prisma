@@ -10,7 +10,7 @@ datasource db {
 }
 
 enum EmailKind {
-  published
+  verified
   guessed
 }
 

@@ -1,52 +1,858 @@
 [
-  {"rank": 1, "company": "Skill-Lync", "website": "https://skill-lync.com", "yc_batch": "W19", "hq": "Chennai", "team_size": 3000, "careers_page": "https://skill-lync.com/careers", "founders": [{"name": "Suryanarayanan Paneerselvam", "college": "St Joseph's College of Engineering, Chennai; University of Wisconsin-Madison", "email": "suryanarayanan@skill-lync.com"}, {"name": "Sarangarajan V Iyengar", "college": "Alagappa Chettiar College of Engineering and Technology; University of Wisconsin-Madison", "email": "sarangarajan@skill-lync.com"}]},
-  {"rank": 2, "company": "Razorpay", "website": "https://razorpay.com", "yc_batch": "W15", "hq": "Bengaluru", "team_size": 2700, "careers_page": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited", "founders": [{"name": "Harshil Mathur", "college": "IIT Roorkee", "email": "harshil@razorpay.com"}, {"name": "Shashank Kumar", "college": "IIT Roorkee", "email": "shashank@razorpay.com"}]},
-  {"rank": 3, "company": "Meesho", "website": "https://www.meesho.com", "yc_batch": "S16", "hq": "Bengaluru", "team_size": 1450, "careers_page": "https://www.meesho.io/jobs", "founders": [{"name": "Vidit Aatrey", "college": "IIT Delhi", "email": "vidit@meesho.com"}, {"name": "Sanjeev Barnwal", "college": "IIT Delhi", "email": "sanjeev@meesho.com"}]},
-  {"rank": 4, "company": "Zepto", "website": "https://www.zeptonow.com", "yc_batch": "W21", "hq": "Mumbai", "team_size": 1300, "careers_page": "https://www.zepto.com/s/careers", "founders": [{"name": "Aadit Palicha", "college": "Stanford University (dropped out)", "email": "aadit@zeptonow.com"}, {"name": "Kaivalya Vohra", "college": "Stanford University (dropped out)", "email": "kaivalya@zeptonow.com"}]},
-  {"rank": 5, "company": "Groww", "website": "https://groww.in", "yc_batch": "W18", "hq": "Bengaluru", "team_size": 1050, "careers_page": "https://groww.in/careers", "founders": [{"name": "Lalit Keshre", "college": "IIT Bombay", "email": "lalit@groww.in"}, {"name": "Harsh Jain", "college": "IIT Delhi; UCLA", "email": "harsh@groww.in"}, {"name": "Ishan Bansal", "college": "BITS Pilani; XLRI", "email": "ishan@groww.in"}, {"name": "Neeraj Singh", "college": "ITM Gwalior; CDAC", "email": "neeraj@groww.in"}]},
-  {"rank": 6, "company": "Clear (ClearTax)", "website": "https://clear.in", "yc_batch": "S14", "hq": "Bengaluru", "team_size": 900, "careers_page": "https://clear.in/s/careers", "founders": [{"name": "Archit Gupta", "college": "IIT Guwahati; University of Wisconsin-Madison", "email": "archit@clear.in"}, {"name": "Srivatsan Chari", "college": null, "email": "srivatsan@clear.in"}, {"name": "Ankit Solanki", "college": null, "email": "ankit@clear.in"}]},
-  {"rank": 7, "company": "Helloverify", "website": "https://www.helloverify.ae", "yc_batch": "W18", "hq": "Noida", "team_size": 600, "careers_page": "https://www.ycombinator.com/companies/helloverify/jobs", "founders": [{"name": "Karan Mirchandani", "college": "Tufts University; London School of Economics; Emory University", "email": "karan@helloverify.ae"}, {"name": "Varun Mirchandani", "college": null, "email": "varun@helloverify.ae"}]},
-  {"rank": 8, "company": "Khatabook", "website": "https://www.khatabook.com", "yc_batch": "S18", "hq": "Bengaluru", "team_size": 350, "careers_page": "https://www.khatabook.com/careers", "founders": [{"name": "Ravish Naresh", "college": "IIT Bombay", "email": "ravish@khatabook.com"}, {"name": "Jaideep Poonia", "college": "IIT Bombay", "email": "jaideep@khatabook.com"}, {"name": "Dhanesh Kumar", "college": "IIT Bombay", "email": "dhanesh@khatabook.com"}, {"name": "Ashish Sonone", "college": "IIT Bombay", "email": "ashish@khatabook.com"}]},
-  {"rank": 9, "company": "Drip Capital", "website": "https://www.dripcapital.com", "yc_batch": "S15", "hq": "Mumbai", "team_size": 280, "careers_page": "https://www.ycombinator.com/companies/drip-capital/jobs", "founders": [{"name": "Pushkar Mukewar", "college": "Wharton School", "email": "pushkar@dripcapital.com"}, {"name": "Neil Kothari", "college": "Stanford University; Wharton School", "email": "neil@dripcapital.com"}]},
-  {"rank": 10, "company": "Advantage Club", "website": "https://advantageclub.ai", "yc_batch": "S21", "hq": "Gurugram", "team_size": 220, "careers_page": "https://www.ycombinator.com/companies/advantage-club/jobs", "founders": [{"name": "Sourabh Deorah", "college": "UCLA", "email": "sourabh@advantageclub.ai"}, {"name": "Smiti Bhatt Deorah", "college": "UCLA", "email": "smiti@advantageclub.ai"}]},
-  {"rank": 11, "company": "Cashfree Payments", "website": "https://www.cashfree.com", "yc_batch": "S17", "hq": "Bengaluru", "team_size": 200, "careers_page": "https://cashfree.com/careers", "founders": [{"name": "Akash Sinha", "college": "IIIT Hyderabad", "email": "akash@cashfree.com"}, {"name": "Reeju Datta", "college": "IIT Kharagpur", "email": "reeju@cashfree.com"}]},
-  {"rank": 12, "company": "Statiq", "website": "https://statiq.in", "yc_batch": "S20", "hq": "Gurugram", "team_size": 200, "careers_page": "https://career.statiq.in/", "founders": [{"name": "Akshit Bansal", "college": null, "email": "akshit@statiq.in"}, {"name": "Raghav Arora", "college": null, "email": "raghav@statiq.in"}]},
-  {"rank": 13, "company": "Novatr", "website": "https://www.novatr.com", "yc_batch": "S21", "hq": "Gurugram", "team_size": 180, "careers_page": "https://novatr.com/career", "founders": [{"name": "Harkunwar Singh", "college": null, "email": "harkunwar@novatr.com"}, {"name": "Vipanchi Handa", "college": "IIM Bangalore", "email": "vipanchi@novatr.com"}, {"name": "Chaithanya Murali", "college": null, "email": "chaithanya@novatr.com"}]},
-  {"rank": 14, "company": "Karbon Card", "website": "https://www.karboncard.com", "yc_batch": "S21", "hq": "Bengaluru", "team_size": 144, "careers_page": "https://www.ycombinator.com/companies/karbon-card/jobs", "founders": [{"name": "Pei-fu Hsieh", "college": null, "email": "pei-fu@karboncard.com"}, {"name": "Amit Jangir", "college": null, "email": "amit@karboncard.com"}, {"name": "Kartik Jain", "college": null, "email": "kartik@karboncard.com"}, {"name": "Sunil Kumar", "college": null, "email": "sunil@karboncard.com"}]},
-  {"rank": 15, "company": "Clinikally", "website": "https://www.clinikally.com", "yc_batch": "S22", "hq": "Gurugram", "team_size": 125, "careers_page": "https://www.ycombinator.com/companies/clinikally/jobs", "founders": [{"name": "Arjun Soin", "college": "Stanford University", "email": "arjun@clinikally.com"}]},
-  {"rank": 16, "company": "AccioJob", "website": "https://acciojob.com", "yc_batch": "W19", "hq": "Gurugram", "team_size": 120, "careers_page": "https://www.ycombinator.com/companies/acciojob/jobs", "founders": [{"name": "Vishu Bansal", "college": "IIT Delhi", "email": "vishu@acciojob.com"}, {"name": "Harsh Sharma", "college": "IIT Delhi", "email": "harsh@acciojob.com"}, {"name": "Priyanshu Agarwal", "college": "IIT Delhi", "email": "priyanshu@acciojob.com"}, {"name": "Yashwardhan Burad", "college": "IIT Delhi", "email": "yashwardhan@acciojob.com"}]},
-  {"rank": 17, "company": "GroMo", "website": "https://www.gromo.in", "yc_batch": "W21", "hq": "Gurugram", "team_size": 100, "careers_page": "https://www.ycombinator.com/companies/gromo/jobs", "founders": [{"name": "Ankit Khandelwal", "college": "IIT Delhi", "email": "ankit@gromo.in"}, {"name": "Darpan Khurana", "college": null, "email": "darpan@gromo.in"}]},
-  {"rank": 18, "company": "RedCarpetUp", "website": "https://redcarpetup.com", "yc_batch": "S15", "hq": "Gurugram", "team_size": 100, "careers_page": "https://www.ycombinator.com/companies/redcarpetup/jobs", "founders": [{"name": "Kartik Venkataraman", "college": "IIT Delhi; UIUC", "email": "kartik@redcarpetup.com"}]},
-  {"rank": 19, "company": "Codingal", "website": "https://www.codingal.com", "yc_batch": "W21", "hq": "Bengaluru", "team_size": 100, "careers_page": "https://www.ycombinator.com/companies/codingal/jobs", "founders": [{"name": "Vivek Prakash", "college": "IIT Roorkee", "email": "vivek@codingal.com"}, {"name": "Satyam Baranwal", "college": "IIT (ISM) Dhanbad", "email": "satyam@codingal.com"}]},
-  {"rank": 20, "company": "Inito", "website": "https://www.inito.com", "yc_batch": "W19", "hq": "Bengaluru", "team_size": 100, "careers_page": "https://www.ycombinator.com/companies/inito/jobs", "founders": [{"name": "Aayush Rai", "college": "IIT Roorkee", "email": "aayush@inito.com"}, {"name": "Varun AV", "college": "IIT Madras", "email": "varun@inito.com"}]},
-  {"rank": 21, "company": "Exly", "website": "https://exlyapp.com", "yc_batch": "W19", "hq": "New Delhi", "team_size": 95, "careers_page": "https://www.ycombinator.com/companies/exly/jobs", "founders": [{"name": "Sidharth Rawat", "college": null, "email": "sidharth@exlyapp.com"}, {"name": "Suyash Sinha", "college": null, "email": "suyash@exlyapp.com"}]},
-  {"rank": 22, "company": "Cityfurnish", "website": "https://cityfurnish.com", "yc_batch": "W19", "hq": "New Delhi", "team_size": 90, "careers_page": "https://www.ycombinator.com/companies/cityfurnish/jobs", "founders": [{"name": "Neerav Jain", "college": null, "email": "neerav@cityfurnish.com"}, {"name": "Saurabh Gupta", "college": null, "email": "saurabh@cityfurnish.com"}]},
-  {"rank": 23, "company": "Vahan", "website": "https://vahan.ai", "yc_batch": "S19", "hq": "Bengaluru", "team_size": 85, "careers_page": "https://www.ycombinator.com/companies/vahan/jobs", "founders": [{"name": "Madhav Krishna", "college": "Columbia University", "email": "madhav@vahan.ai"}]},
-  {"rank": 24, "company": "Adalat AI", "website": "https://adalat.ai", "yc_batch": "F26", "hq": "Bengaluru", "team_size": 80, "careers_page": "https://www.ycombinator.com/companies/adalat-ai/jobs", "founders": [{"name": "Utkarsh Saxena", "college": "Harvard Law School; Harvard Kennedy School; University of Oxford", "email": "utkarsh@adalat.ai"}, {"name": "Arghya Bhattacharya", "college": "IIIT Hyderabad", "email": "arghya@adalat.ai"}]},
-  {"rank": 25, "company": "RDash", "website": "https://www.rdash.io", "yc_batch": "W22", "hq": "Gurugram", "team_size": 80, "careers_page": "https://www.ycombinator.com/companies/rdash/jobs", "founders": [{"name": "Amit Bansal", "college": null, "email": "amit@rdash.io"}, {"name": "Puneet Bansal", "college": "IIT Delhi", "email": "puneet@rdash.io"}]},
-  {"rank": 26, "company": "Stownest", "website": "https://stownest.com", "yc_batch": "S21", "hq": "Bengaluru", "team_size": 80, "careers_page": "https://www.ycombinator.com/companies/stownest/jobs", "founders": [{"name": "Sudhindra Subbarao", "college": null, "email": "sudhindra@stownest.com"}, {"name": "Ramesh Chincholi", "college": null, "email": "ramesh@stownest.com"}, {"name": "Amieth Kumar", "college": null, "email": "amieth@stownest.com"}, {"name": "Srinivasa Murthy", "college": null, "email": "srinivasa@stownest.com"}]},
-  {"rank": 27, "company": "Ivy Homes", "website": "https://ivy.homes", "yc_batch": "S21", "hq": "Bengaluru", "team_size": 80, "careers_page": "https://www.ycombinator.com/companies/ivy-homes/jobs", "founders": [{"name": "Pritam Thakur", "college": null, "email": "pritam@ivy.homes"}]},
-  {"rank": 28, "company": "Peoplebox.ai", "website": "https://www.peoplebox.ai", "yc_batch": "S22", "hq": "Bengaluru", "team_size": 75, "careers_page": "https://www.ycombinator.com/companies/peoplebox/jobs", "founders": [{"name": "Abhinav Chugh", "college": "IIT Delhi; UCD Smurfit Business School", "email": "abhinav@peoplebox.ai"}, {"name": "Alagu M", "college": "NIT Trichy", "email": "alagu@peoplebox.ai"}]},
-  {"rank": 29, "company": "OkCredit", "website": "https://www.okcredit.in", "yc_batch": "S18", "hq": "Bengaluru", "team_size": 70, "careers_page": "https://www.ycombinator.com/companies/okcredit/jobs", "founders": [{"name": "Gaurav Kumar", "college": null, "email": "gaurav@okcredit.in"}, {"name": "Harsh Pokharna", "college": null, "email": "harsh@okcredit.in"}, {"name": "Aditya Prasad", "college": null, "email": "aditya@okcredit.in"}]},
-  {"rank": 30, "company": "Binks", "website": "https://getbinks.com", "yc_batch": "S19", "hq": "Bengaluru", "team_size": 70, "careers_page": "https://www.ycombinator.com/companies/binks/jobs", "founders": [{"name": "Aamna Khan", "college": null, "email": "aamna@getbinks.com"}, {"name": "Raj Vardhan", "college": null, "email": "raj@getbinks.com"}]},
-  {"rank": 31, "company": "farmtheory", "website": "https://farmtheory.in", "yc_batch": "W20", "hq": "Bengaluru", "team_size": 65, "careers_page": "https://www.ycombinator.com/companies/farmtheory/jobs", "founders": [{"name": "Arpit Agarwal", "college": null, "email": "arpit@farmtheory.in"}, {"name": "Sakshi Agarwal", "college": null, "email": "sakshi@farmtheory.in"}]},
-  {"rank": 32, "company": "Morphle Labs", "website": "https://morphlelabs.com", "yc_batch": "W20", "hq": "Bengaluru", "team_size": 65, "careers_page": "https://www.ycombinator.com/companies/morphle-labs/jobs", "founders": [{"name": "Rohit Hiwale", "college": null, "email": "rohit@morphlelabs.com"}]},
-  {"rank": 33, "company": "Swipe", "website": "https://getswipe.in", "yc_batch": "S21", "hq": "Hyderabad", "team_size": 60, "careers_page": "https://www.ycombinator.com/companies/swipe-2/jobs", "founders": [{"name": "Aditya Vemuganti", "college": null, "email": "aditya@getswipe.in"}, {"name": "Sri Teja Allaparthi", "college": null, "email": "sri@getswipe.in"}]},
-  {"rank": 34, "company": "SaveIN", "website": "https://www.savein.money", "yc_batch": "W22", "hq": "Delhi", "team_size": 60, "careers_page": "https://www.ycombinator.com/companies/savein/jobs", "founders": [{"name": "Jitin Bhasin", "college": "Indian Institute of Foreign Trade", "email": "jitin@savein.money"}, {"name": "Gaurav Luthra", "college": null, "email": "gaurav@savein.money"}]},
-  {"rank": 35, "company": "Decentro", "website": "https://decentro.tech", "yc_batch": "S20", "hq": "Bengaluru", "team_size": 60, "careers_page": "https://www.ycombinator.com/companies/22003", "founders": [{"name": "Rohit Taneja", "college": null, "email": "rohit@decentro.tech"}]},
-  {"rank": 36, "company": "ZiffyHomes", "website": "https://www.ziffyhomes.com", "yc_batch": "S18", "hq": "Gurugram", "team_size": 57, "careers_page": "https://www.ycombinator.com/companies/ziffyhomes/jobs", "founders": [{"name": "Sanchal Ranjan", "college": null, "email": "sanchal@ziffyhomes.com"}, {"name": "Saurabh Kumar", "college": null, "email": "saurabh@ziffyhomes.com"}]},
-  {"rank": 37, "company": "Kosh", "website": "https://getkosh.com", "yc_batch": "W20", "hq": "Gurugram", "team_size": 56, "careers_page": "https://www.ycombinator.com/companies/kosh/jobs", "founders": [{"name": "Sahil Bansal", "college": "IIT Delhi", "email": "sahil@getkosh.com"}, {"name": "Aayush Goel", "college": "IIT Delhi", "email": "aayush@getkosh.com"}]},
-  {"rank": 38, "company": "Flux Auto", "website": "https://fluxauto.ai", "yc_batch": "W21", "hq": "Bengaluru", "team_size": 56, "careers_page": "https://www.ycombinator.com/companies/flux-auto/jobs", "founders": [{"name": "Pranav Manpuria", "college": "Illinois Institute of Technology", "email": "pranav@fluxauto.ai"}, {"name": "Abhishek Gupta", "college": null, "email": "abhishek@fluxauto.ai"}]},
-  {"rank": 39, "company": "MedPiper Technologies", "website": "https://www.medpiper.com", "yc_batch": "S20", "hq": "Bengaluru", "team_size": 55, "careers_page": "https://www.ycombinator.com/companies/medpiper-technologies-inc/jobs", "founders": [{"name": "Nitthin Chandran Nair", "college": null, "email": "nitthin@medpiper.com"}, {"name": "Pranay Suyash", "college": null, "email": "pranay@medpiper.com"}]},
-  {"rank": 40, "company": "UrbanKisaan", "website": "https://www.urbankisaan.com", "yc_batch": "W20", "hq": "Hyderabad", "team_size": 53, "careers_page": "https://www.ycombinator.com/companies/urbankisaan/jobs", "founders": [{"name": "Vihari Kanukollu", "college": null, "email": "vihari@urbankisaan.com"}, {"name": "Srinivas Chaganti", "college": null, "email": "srinivas@urbankisaan.com"}, {"name": "Sairam Reddy Palicherla", "college": null, "email": "sairam@urbankisaan.com"}]},
-  {"rank": 41, "company": "OneFin", "website": "https://www.onefin.in", "yc_batch": "W17", "hq": "Bengaluru", "team_size": 50, "careers_page": "https://www.ycombinator.com/companies/onefin/jobs", "founders": [{"name": "Pratish Gandhi", "college": null, "email": "pratish@onefin.in"}, {"name": "Harshit Vaishnav", "college": null, "email": "harshit@onefin.in"}]},
-  {"rank": 42, "company": "Material Depot", "website": "https://materialdepot.com", "yc_batch": "W22", "hq": "Bengaluru", "team_size": 50, "careers_page": "https://www.ycombinator.com/companies/material-depot/jobs", "founders": [{"name": "Manish Reddy", "college": null, "email": "manish@materialdepot.com"}, {"name": "Sarthak Agrawal", "college": null, "email": "sarthak@materialdepot.com"}]},
-  {"rank": 43, "company": "Kodo", "website": "https://www.kodo.com", "yc_batch": "W21", "hq": "Mumbai", "team_size": 45, "careers_page": "https://www.ycombinator.com/companies/kodo/jobs", "founders": [{"name": "Deepti Sanghi", "college": null, "email": "deepti@kodo.com"}]},
-  {"rank": 44, "company": "AlgoTest", "website": "https://algotest.in", "yc_batch": "S22", "hq": "Delhi", "team_size": 40, "careers_page": "https://www.ycombinator.com/companies/algotest/jobs", "founders": [{"name": "Raghav Malik", "college": "University of Waterloo; Columbia University", "email": "raghav@algotest.in"}]},
-  {"rank": 45, "company": "SalaryBox", "website": "https://salarybox.in", "yc_batch": "S21", "hq": "Gurugram", "team_size": 40, "careers_page": "https://www.ycombinator.com/companies/salarybox/jobs", "founders": [{"name": "Nikhil Goel", "college": null, "email": "nikhil@salarybox.in"}, {"name": "Peeyush Goyal", "college": null, "email": "peeyush@salarybox.in"}]},
-  {"rank": 46, "company": "zingbus", "website": "https://www.zingbus.com", "yc_batch": "W21", "hq": "Gurugram", "team_size": 40, "careers_page": "https://www.ycombinator.com/companies/zingbus/jobs", "founders": [{"name": "Prashant Kumar", "college": "IIT Kharagpur", "email": "prashant@zingbus.com"}, {"name": "Ravi Verma", "college": null, "email": "ravi@zingbus.com"}, {"name": "Mratunjay Beniwal", "college": null, "email": "mratunjay@zingbus.com"}]},
-  {"rank": 47, "company": "AlgoUniversity", "website": "https://algouniversity.com", "yc_batch": "S21", "hq": "Bengaluru", "team_size": 40, "careers_page": "https://www.ycombinator.com/companies/algouniversity/jobs", "founders": [{"name": "Manas Kumar Verma", "college": null, "email": "manas@algouniversity.com"}, {"name": "Swapnil Daga", "college": null, "email": "swapnil@algouniversity.com"}]},
-  {"rank": 48, "company": "Weekday", "website": "https://weekday.works", "yc_batch": "W21", "hq": "Bengaluru", "team_size": 38, "careers_page": "https://www.ycombinator.com/companies/weekday/jobs", "founders": [{"name": "Amit Singh", "college": null, "email": "amit@weekday.works"}, {"name": "Chetan Dalal", "college": null, "email": "chetan@weekday.works"}, {"name": "Anubhav Malik", "college": null, "email": "anubhav@weekday.works"}]},
-  {"rank": 49, "company": "Writesonic", "website": "https://writesonic.com", "yc_batch": "S21", "hq": "New Delhi", "team_size": 35, "careers_page": "https://www.ycombinator.com/companies/writesonic/jobs", "founders": [{"name": "Samanyou Garg", "college": "University of Manchester", "email": "samanyou@writesonic.com"}]},
-  {"rank": 50, "company": "Landeed", "website": "https://www.landeed.com", "yc_batch": "S22", "hq": "Hyderabad", "team_size": 35, "careers_page": "https://www.ycombinator.com/companies/landeed/jobs", "founders": [{"name": "Sanjay Mandava", "college": null, "email": "sanjay@landeed.com"}, {"name": "ZJ Lin", "college": null, "email": "zj@landeed.com"}, {"name": "Jonathan Richards", "college": null, "email": "jonathan@landeed.com"}]}
+ {
+  "name": "Khatabook",
+  "domain": "khatabook.com",
+  "about": "digital ledger and billing app for small businesses in India",
+  "city": "Bengaluru",
+  "batch": "S18",
+  "tags": [
+   "fintech",
+   "mobile",
+   "saas"
+  ],
+  "hiring": true,
+  "source": "https://www.khatabook.com/careers",
+  "founders": [
+   {
+    "name": "Ravish Naresh",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at IIT Bombay.",
+    "source": "https://www.khatabook.com/careers",
+    "college": "IIT Bombay",
+    "email": "ravish@khatabook.com"
+   },
+   {
+    "name": "Jaideep Poonia",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at IIT Bombay.",
+    "source": "https://www.khatabook.com/careers",
+    "college": "IIT Bombay",
+    "email": "jaideep@khatabook.com"
+   }
+  ]
+ },
+ {
+  "name": "Drip Capital",
+  "domain": "dripcapital.com",
+  "about": "trade finance for small exporters",
+  "city": "Mumbai",
+  "batch": "S15",
+  "tags": [
+   "fintech",
+   "data"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/drip-capital",
+  "founders": [
+   {
+    "name": "Pushkar Mukewar",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at Wharton School.",
+    "source": "https://www.ycombinator.com/companies/drip-capital",
+    "college": "Wharton School",
+    "email": "pushkar@dripcapital.com"
+   },
+   {
+    "name": "Neil Kothari",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at Stanford University; Wharton School.",
+    "source": "https://www.ycombinator.com/companies/drip-capital",
+    "college": "Stanford University; Wharton School",
+    "email": "neil@dripcapital.com"
+   }
+  ]
+ },
+ {
+  "name": "Advantage Club",
+  "domain": "advantageclub.ai",
+  "about": "employee rewards and benefits platform",
+  "city": "Gurugram",
+  "batch": "S21",
+  "tags": [
+   "saas",
+   "consumer"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/advantage-club",
+  "founders": [
+   {
+    "name": "Sourabh Deorah",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at UCLA.",
+    "source": "https://www.ycombinator.com/companies/advantage-club",
+    "college": "UCLA",
+    "email": "sourabh@advantageclub.ai"
+   },
+   {
+    "name": "Smiti Bhatt Deorah",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at UCLA.",
+    "source": "https://www.ycombinator.com/companies/advantage-club",
+    "college": "UCLA",
+    "email": "smiti@advantageclub.ai"
+   }
+  ]
+ },
+ {
+  "name": "Cashfree Payments",
+  "domain": "cashfree.com",
+  "about": "payments and payouts APIs for businesses",
+  "city": "Bengaluru",
+  "batch": "S17",
+  "tags": [
+   "fintech",
+   "backend",
+   "devtools"
+  ],
+  "hiring": true,
+  "source": "https://cashfree.com/careers",
+  "founders": [
+   {
+    "name": "Akash Sinha",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at IIIT Hyderabad.",
+    "source": "https://cashfree.com/careers",
+    "college": "IIIT Hyderabad",
+    "email": "akash@cashfree.com"
+   },
+   {
+    "name": "Reeju Datta",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at IIT Kharagpur.",
+    "source": "https://cashfree.com/careers",
+    "college": "IIT Kharagpur",
+    "email": "reeju@cashfree.com"
+   }
+  ]
+ },
+ {
+  "name": "Statiq",
+  "domain": "statiq.in",
+  "about": "electric vehicle charging network",
+  "city": "Gurugram",
+  "batch": "S20",
+  "tags": [
+   "infra",
+   "consumer",
+   "mobile"
+  ],
+  "hiring": true,
+  "source": "https://career.statiq.in/",
+  "founders": [
+   {
+    "name": "Akshit Bansal",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Statiq.",
+    "source": "https://career.statiq.in/"
+   },
+   {
+    "name": "Raghav Arora",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Statiq.",
+    "source": "https://career.statiq.in/"
+   }
+  ]
+ },
+ {
+  "name": "Novatr",
+  "domain": "novatr.com",
+  "about": "online learning for architects and civil engineers",
+  "city": "Gurugram",
+  "batch": "S21",
+  "tags": [
+   "consumer"
+  ],
+  "hiring": true,
+  "source": "https://novatr.com/career",
+  "founders": [
+   {
+    "name": "Harkunwar Singh",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Novatr.",
+    "source": "https://novatr.com/career"
+   },
+   {
+    "name": "Vipanchi Handa",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at IIM Bangalore.",
+    "source": "https://novatr.com/career",
+    "college": "IIM Bangalore"
+   }
+  ]
+ },
+ {
+  "name": "Karbon Card",
+  "domain": "karboncard.com",
+  "about": "business credit cards and spend management",
+  "city": "Bengaluru",
+  "batch": "S21",
+  "tags": [
+   "fintech",
+   "saas"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/karbon-card",
+  "founders": [
+   {
+    "name": "Pei-fu Hsieh",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Karbon Card.",
+    "source": "https://www.ycombinator.com/companies/karbon-card"
+   },
+   {
+    "name": "Amit Jangir",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Karbon Card.",
+    "source": "https://www.ycombinator.com/companies/karbon-card"
+   }
+  ]
+ },
+ {
+  "name": "Clinikally",
+  "domain": "clinikally.com",
+  "about": "online dermatology and skincare care",
+  "city": "Gurugram",
+  "batch": "S22",
+  "tags": [
+   "consumer",
+   "mobile"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/clinikally",
+  "founders": [
+   {
+    "name": "Arjun Soin",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at Stanford University.",
+    "source": "https://www.ycombinator.com/companies/clinikally",
+    "college": "Stanford University"
+   }
+  ]
+ },
+ {
+  "name": "AccioJob",
+  "domain": "acciojob.com",
+  "about": "tech skilling and placements for college students",
+  "city": "Gurugram",
+  "batch": "W19",
+  "tags": [
+   "consumer"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/acciojob",
+  "founders": [
+   {
+    "name": "Vishu Bansal",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at IIT Delhi.",
+    "source": "https://www.ycombinator.com/companies/acciojob",
+    "college": "IIT Delhi"
+   },
+   {
+    "name": "Harsh Sharma",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at IIT Delhi.",
+    "source": "https://www.ycombinator.com/companies/acciojob",
+    "college": "IIT Delhi"
+   }
+  ]
+ },
+ {
+  "name": "GroMo",
+  "domain": "gromo.in",
+  "about": "platform for selling financial products through a partner network",
+  "city": "Gurugram",
+  "batch": "W21",
+  "tags": [
+   "fintech",
+   "mobile"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/gromo",
+  "founders": [
+   {
+    "name": "Ankit Khandelwal",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at IIT Delhi.",
+    "source": "https://www.ycombinator.com/companies/gromo",
+    "college": "IIT Delhi"
+   },
+   {
+    "name": "Darpan Khurana",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of GroMo.",
+    "source": "https://www.ycombinator.com/companies/gromo"
+   }
+  ]
+ },
+ {
+  "name": "RedCarpetUp",
+  "domain": "redcarpetup.com",
+  "about": "credit for first-time borrowers",
+  "city": "Gurugram",
+  "batch": "S15",
+  "tags": [
+   "fintech",
+   "mobile"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/redcarpetup",
+  "founders": [
+   {
+    "name": "Kartik Venkataraman",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at IIT Delhi; UIUC.",
+    "source": "https://www.ycombinator.com/companies/redcarpetup",
+    "college": "IIT Delhi; UIUC"
+   }
+  ]
+ },
+ {
+  "name": "Codingal",
+  "domain": "codingal.com",
+  "about": "live online coding classes for kids",
+  "city": "Bengaluru",
+  "batch": "W21",
+  "tags": [
+   "consumer"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/codingal",
+  "founders": [
+   {
+    "name": "Vivek Prakash",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at IIT Roorkee.",
+    "source": "https://www.ycombinator.com/companies/codingal",
+    "college": "IIT Roorkee"
+   },
+   {
+    "name": "Satyam Baranwal",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at IIT (ISM) Dhanbad.",
+    "source": "https://www.ycombinator.com/companies/codingal",
+    "college": "IIT (ISM) Dhanbad"
+   }
+  ]
+ },
+ {
+  "name": "Inito",
+  "domain": "inito.com",
+  "about": "at-home fertility tracking with a hormone reader and app",
+  "city": "Bengaluru",
+  "batch": "W19",
+  "tags": [
+   "consumer",
+   "mobile"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/inito",
+  "founders": [
+   {
+    "name": "Aayush Rai",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at IIT Roorkee.",
+    "source": "https://www.ycombinator.com/companies/inito",
+    "college": "IIT Roorkee"
+   },
+   {
+    "name": "Varun AV",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at IIT Madras.",
+    "source": "https://www.ycombinator.com/companies/inito",
+    "college": "IIT Madras"
+   }
+  ]
+ },
+ {
+  "name": "Exly",
+  "domain": "exlyapp.com",
+  "about": "platform for coaches and creators to run their business",
+  "city": "New Delhi",
+  "batch": "W19",
+  "tags": [
+   "saas"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/exly",
+  "founders": [
+   {
+    "name": "Sidharth Rawat",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Exly.",
+    "source": "https://www.ycombinator.com/companies/exly"
+   },
+   {
+    "name": "Suyash Sinha",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Exly.",
+    "source": "https://www.ycombinator.com/companies/exly"
+   }
+  ]
+ },
+ {
+  "name": "Cityfurnish",
+  "domain": "cityfurnish.com",
+  "about": "furniture and appliance rentals",
+  "city": "New Delhi",
+  "batch": "W19",
+  "tags": [
+   "consumer"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/cityfurnish",
+  "founders": [
+   {
+    "name": "Neerav Jain",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Cityfurnish.",
+    "source": "https://www.ycombinator.com/companies/cityfurnish"
+   },
+   {
+    "name": "Saurabh Gupta",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Cityfurnish.",
+    "source": "https://www.ycombinator.com/companies/cityfurnish"
+   }
+  ]
+ },
+ {
+  "name": "Vahan",
+  "domain": "vahan.co",
+  "about": "AI hiring assistant for blue-collar jobs",
+  "city": "Bengaluru",
+  "batch": "S19",
+  "tags": [
+   "ai",
+   "saas"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/vahan",
+  "founders": [
+   {
+    "name": "Madhav Krishna",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at Columbia University.",
+    "source": "https://www.ycombinator.com/companies/vahan",
+    "college": "Columbia University"
+   }
+  ]
+ },
+ {
+  "name": "Adalat AI",
+  "domain": "adalat.ai",
+  "about": "AI tools for courts and case records",
+  "city": "Bengaluru",
+  "batch": "F26",
+  "tags": [
+   "ai",
+   "saas"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/adalat-ai",
+  "founders": [
+   {
+    "name": "Utkarsh Saxena",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at Harvard Law School; Harvard Kennedy School; University of Oxford.",
+    "source": "https://www.ycombinator.com/companies/adalat-ai",
+    "college": "Harvard Law School; Harvard Kennedy School; University of Oxford"
+   },
+   {
+    "name": "Arghya Bhattacharya",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at IIIT Hyderabad.",
+    "source": "https://www.ycombinator.com/companies/adalat-ai",
+    "college": "IIIT Hyderabad"
+   }
+  ]
+ },
+ {
+  "name": "Peoplebox.ai",
+  "domain": "peoplebox.ai",
+  "about": "goals and performance software for teams",
+  "city": "Bengaluru",
+  "batch": "S22",
+  "tags": [
+   "saas",
+   "data"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/peoplebox",
+  "founders": [
+   {
+    "name": "Abhinav Chugh",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at IIT Delhi; UCD Smurfit Business School.",
+    "source": "https://www.ycombinator.com/companies/peoplebox",
+    "college": "IIT Delhi; UCD Smurfit Business School"
+   },
+   {
+    "name": "Alagu M",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at NIT Trichy.",
+    "source": "https://www.ycombinator.com/companies/peoplebox",
+    "college": "NIT Trichy"
+   }
+  ]
+ },
+ {
+  "name": "OkCredit",
+  "domain": "okcredit.com",
+  "about": "digital ledger and payments app for small shops",
+  "city": "Bengaluru",
+  "batch": "S18",
+  "tags": [
+   "fintech",
+   "mobile"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/okcredit",
+  "founders": [
+   {
+    "name": "Gaurav Kumar",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of OkCredit.",
+    "source": "https://www.ycombinator.com/companies/okcredit"
+   },
+   {
+    "name": "Harsh Pokharna",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of OkCredit.",
+    "source": "https://www.ycombinator.com/companies/okcredit"
+   }
+  ]
+ },
+ {
+  "name": "Swipe",
+  "domain": "getswipe.in",
+  "about": "billing and invoicing software for small businesses",
+  "city": "Hyderabad",
+  "batch": "S21",
+  "tags": [
+   "saas",
+   "fintech"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/swipe-2",
+  "founders": [
+   {
+    "name": "Aditya Vemuganti",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Swipe.",
+    "source": "https://www.ycombinator.com/companies/swipe-2"
+   },
+   {
+    "name": "Sri Teja Allaparthi",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Swipe.",
+    "source": "https://www.ycombinator.com/companies/swipe-2"
+   }
+  ]
+ },
+ {
+  "name": "Decentro",
+  "domain": "decentro.tech",
+  "about": "banking and payments APIs for fintechs",
+  "city": "Bengaluru",
+  "batch": "S20",
+  "tags": [
+   "fintech",
+   "backend",
+   "devtools"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/22003",
+  "founders": [
+   {
+    "name": "Rohit Taneja",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Decentro.",
+    "source": "https://www.ycombinator.com/companies/22003"
+   }
+  ]
+ },
+ {
+  "name": "UrbanKisaan",
+  "domain": "urbankisaan.com",
+  "about": "vertical farming and fresh produce",
+  "city": "Hyderabad",
+  "batch": "W20",
+  "tags": [
+   "consumer"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/urbankisaan",
+  "founders": [
+   {
+    "name": "Vihari Kanukollu",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of UrbanKisaan.",
+    "source": "https://www.ycombinator.com/companies/urbankisaan"
+   },
+   {
+    "name": "Srinivas Chaganti",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of UrbanKisaan.",
+    "source": "https://www.ycombinator.com/companies/urbankisaan"
+   }
+  ]
+ },
+ {
+  "name": "OneFin",
+  "domain": "onefin.app",
+  "about": "lending infrastructure for fintechs",
+  "city": "Bengaluru",
+  "batch": "W17",
+  "tags": [
+   "fintech",
+   "backend"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/onefin",
+  "founders": [
+   {
+    "name": "Pratish Gandhi",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of OneFin.",
+    "source": "https://www.ycombinator.com/companies/onefin"
+   },
+   {
+    "name": "Harshit Vaishnav",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of OneFin.",
+    "source": "https://www.ycombinator.com/companies/onefin"
+   }
+  ]
+ },
+ {
+  "name": "Material Depot",
+  "domain": "materialdepot.in",
+  "about": "building materials marketplace",
+  "city": "Bengaluru",
+  "batch": "W22",
+  "tags": [
+   "consumer"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/material-depot",
+  "founders": [
+   {
+    "name": "Manish Reddy",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Material Depot.",
+    "source": "https://www.ycombinator.com/companies/material-depot"
+   },
+   {
+    "name": "Sarthak Agrawal",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Material Depot.",
+    "source": "https://www.ycombinator.com/companies/material-depot"
+   }
+  ]
+ },
+ {
+  "name": "Kodo",
+  "domain": "kodo.in",
+  "about": "spend management and corporate payments for businesses",
+  "city": "Mumbai",
+  "batch": "W21",
+  "tags": [
+   "fintech",
+   "saas"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/kodo",
+  "founders": [
+   {
+    "name": "Deepti Sanghi",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Kodo.",
+    "source": "https://www.ycombinator.com/companies/kodo"
+   }
+  ]
+ },
+ {
+  "name": "AlgoTest",
+  "domain": "algotest.in",
+  "about": "algorithmic trading platform for options traders",
+  "city": "Delhi",
+  "batch": "S22",
+  "tags": [
+   "fintech",
+   "data"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/algotest",
+  "founders": [
+   {
+    "name": "Raghav Malik",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at University of Waterloo; Columbia University.",
+    "source": "https://www.ycombinator.com/companies/algotest",
+    "college": "University of Waterloo; Columbia University"
+   }
+  ]
+ },
+ {
+  "name": "SalaryBox",
+  "domain": "salarybox.in",
+  "about": "attendance and payroll app for small businesses",
+  "city": "Gurugram",
+  "batch": "S21",
+  "tags": [
+   "saas",
+   "mobile"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/salarybox",
+  "founders": [
+   {
+    "name": "Nikhil Goel",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of SalaryBox.",
+    "source": "https://www.ycombinator.com/companies/salarybox"
+   },
+   {
+    "name": "Peeyush Goyal",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of SalaryBox.",
+    "source": "https://www.ycombinator.com/companies/salarybox"
+   }
+  ]
+ },
+ {
+  "name": "zingbus",
+  "domain": "zingbus.com",
+  "about": "intercity bus travel",
+  "city": "Gurugram",
+  "batch": "W21",
+  "tags": [
+   "consumer",
+   "mobile"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/zingbus",
+  "founders": [
+   {
+    "name": "Prashant Kumar",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Studied at IIT Kharagpur.",
+    "source": "https://www.ycombinator.com/companies/zingbus",
+    "college": "IIT Kharagpur"
+   },
+   {
+    "name": "Ravi Verma",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of zingbus.",
+    "source": "https://www.ycombinator.com/companies/zingbus"
+   }
+  ]
+ },
+ {
+  "name": "AlgoUniversity",
+  "domain": "algouniversity.com",
+  "about": "software engineering school",
+  "city": "Bengaluru",
+  "batch": "S21",
+  "tags": [
+   "consumer"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/algouniversity",
+  "founders": [
+   {
+    "name": "Manas Kumar Verma",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of AlgoUniversity.",
+    "source": "https://www.ycombinator.com/companies/algouniversity"
+   },
+   {
+    "name": "Swapnil Daga",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of AlgoUniversity.",
+    "source": "https://www.ycombinator.com/companies/algouniversity"
+   }
+  ]
+ },
+ {
+  "name": "Weekday",
+  "domain": "weekday.works",
+  "about": "hiring platform for tech and startup roles",
+  "city": "Bengaluru",
+  "batch": "W21",
+  "tags": [
+   "saas"
+  ],
+  "hiring": true,
+  "source": "https://www.ycombinator.com/companies/weekday",
+  "founders": [
+   {
+    "name": "Amit Singh",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Weekday.",
+    "source": "https://www.ycombinator.com/companies/weekday"
+   },
+   {
+    "name": "Chetan Dalal",
+    "role": "Co-founder",
+    "companies": [],
+    "bio": "Co-founder of Weekday.",
+    "source": "https://www.ycombinator.com/companies/weekday"
+   }
+  ]
+ }
 ]
