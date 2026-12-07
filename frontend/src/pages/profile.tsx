@@ -79,7 +79,7 @@ export function Component() {
   }
   if (loading) return <Note>Loading</Note>
   if (error || !profile) return <Fail>{error}</Fail>
-const empty = !profile?.college && !profile?.skills?.length;
+  const empty = !profile.college && !profile.skills.length
   return (
     <section>
       <h1 className="font-head text-4xl font-semibold tracking-tight">{profile.name || "Your profile"}</h1>

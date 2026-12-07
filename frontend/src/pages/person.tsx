@@ -10,6 +10,11 @@ export function Component() {
   const { data, error, loading } = useFetchData<Detail>(`/people/${id ?? ""}`)
   const [busy, setBusy] = useState(false)
   const [err, setErr] = useState<string>()
+  const [mx, setMx] = useState<boolean>()
+  const recheck = async () => {
+    setErr(undefined)
+    try { setMx((await api.post<{ mx: boolean }>(`/people/${id ?? ""}/recheck`)).data.mx) } catch (error) { setErr(msg(error)) }
+  }
   const write = async () => {
     setBusy(true)
     setErr(undefined)
@@ -34,7 +39,8 @@ export function Component() {
       <div>
         <Label>email</Label>
         <p className="font-mono text-sm">{data.email}</p>
-        <Note>{data.kind === "published" ? "published by them" : "guessed from their name and domain, the mailbox is not confirmed"}. {data.mx ? "The domain accepts mail." : "The domain has no mail records."}</Note>
+        <Note>{data.kind === "verified" ? "verified by hand" : "guessed from their name and domain, the mailbox is not confirmed"}. {(mx ?? data.mx) ? "The domain accepts mail." : "The domain has no mail records."}</Note>
+        <button className={quiet} onClick={() => { void recheck() }}>Recheck domain</button>
       </div>
       <div>
         <button className={button} disabled={busy} onClick={() => { void write() }}>{busy ? "Writing" : "Write email"}</button>
